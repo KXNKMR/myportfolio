@@ -1,0 +1,456 @@
+*{
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+/* common class */
+.container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+    /* background-color: rgba(211, 211, 211, 0.274); */
+}
+
+/*  navbar */
+header {
+    /* width: 5%; */
+    height: 100vh;
+    /* background-color: lightgoldenrodyellow; */
+    display: flex;
+    align-items: center;
+    position: fixed;
+}
+
+.menu-btn {
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 30px;
+    /* color: rgb(42, 126, 159); */
+    color: goldenrod;
+    padding: 2px;
+    border-radius: 100%;
+    background-color: black;
+    display: none;
+}
+
+.items {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.items li {
+    padding: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.items li i {
+    font-size: 40px;
+    /* color: rgb(42, 126, 159); */
+    color: black;
+    padding: 2px;
+}
+
+.items a {
+    text-decoration: none;
+    text-align: center;
+}
+
+.items li:hover{
+    background-color: black;
+    border-radius: 100%;
+}
+
+.items li i:hover{
+    color: goldenrod;
+}
+
+/* home section */
+.home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    /* gap: 10px; */
+}
+
+.name {
+    text-transform: capitalize;
+    font-family: "Tangerine", cursive;
+    color: goldenrod;
+    font-size: 100px;
+    margin-top: 100px;
+    margin-bottom: 0px;
+}
+
+.bio {
+    font-size: 30px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.bckimg {
+    width: 100vw;
+    height: 100vh;
+    background-image: url(./Desktop_Wallpapers_HD_Part414__046.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hlinks li {
+    padding: 5px;
+    font-size: 1.8rem;
+}
+
+.hlinks li a {
+    text-decoration: none;
+    color: black;
+    padding: 2px ;
+}
+
+.hlinks {
+    width: 30%;
+    margin: auto;
+    margin-top: 10px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.5s ease-in;
+    cursor: pointer;
+}
+
+.hlinks li a:hover{
+    border-radius: 100%;
+    background-color: black;
+    color: goldenrod;
+}
+
+/* about */
+#about {
+    width: 100%;
+    height: 100%;
+    padding-top: 4rem;
+}
+
+#about .title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#about .about-content .left img {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 100%;
+}
+
+section .title h1 {
+    font-size: 4.5rem;
+    color:goldenrod;
+    text-align: center;
+    font-family: "Tangerine", cursive;
+}
+
+#about .title p {
+    color:#888;
+    font-size: 1.2rem;
+}
+
+#about .about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+#about .content .text {
+    color: #222;
+}
+
+#about .about-content .right .content .info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#about .about-content .right .content .info .list{
+    width: 100%;
+}
+
+#about .about-content .right .content .info .list li {
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#about .about-content .right .content .desc {
+    width: 100%;
+    text-align: justify;
+    word-break: break-all;
+    color: #888;
+}
+
+/* skills */
+.skills {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+}
+
+.details h3, p {
+    margin-bottom: 0px;
+}
+
+.slot {
+    width: 500px;
+}
+
+.bar progress {
+    width: 100%;
+    /* background-color: black; */
+}
+
+
+/* resume section */
+#resume {
+    width: 100%;
+    height: 100%;
+    padding-top: 5rem;
+}
+
+#resume .title {
+    color:#888;
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#resume .resume-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#resume .resume-item {
+    padding: 0 0 20px 20px;
+    margin-top: -2px;
+    border-left: 2px solid goldenrod;
+    position: relative;
+}
+
+#resume .resume-item::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid goldenrod;
+    left: -8px;
+    top: 0;
+    background-color: goldenrod;
+}
+
+/* projects section */
+#projects {
+    width: 100%;
+    height: 100%;
+    padding-top: 5rem;
+    padding-bottom: 2rem;
+}
+
+#projects .title {
+    color:#888;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#projects .container {
+    width: 80%;
+    height: 100%;
+    margin: auto;
+}
+
+#projects .projects-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#projects .projects-content .card {
+    margin: 5px;
+    width: 100%;
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+#projects .projects-content .card .card-img {
+    width: 100%;
+    height: 100%;
+}
+
+#projects .projects-content .card .card-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.projects-content .card .card-content {
+    padding: 10px;
+}
+
+.projects-content .card .card-content h4{
+        text-align: center;
+        color: goldenrod;
+        text-transform: uppercase;
+}
+
+
+.projects-content .card .card-content p{
+        text-align: justify;
+        color: #555;
+        text-transform: uppercase;
+        word-break: break-all;
+        font-size: 0.7rem;
+        line-height: 1.5;
+}
+
+.card .links {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.projects-content .card .card-content .links a {
+    text-decoration: underline;
+    color:navy;
+    cursor: pointer;
+
+}
+
+/* contact section */
+#contact {
+    width: 100%;
+    height: 100%;
+    padding-top: 5rem;
+}
+
+#contact .container {
+    width: 80%;
+    margin: auto;
+}
+
+#contact .container .title {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #888;
+}
+
+#contact .contact-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#contact .contact-content .left .form-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    margin-top: 1rem;
+}
+
+#contact .contact-content .form-item .form-input {
+    width: 100%;
+    padding: 6px 8px;
+    outline: none;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+}
+
+#contact .contact-content .left .btn-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+#contact .contact-content .left .btn-group .btn {
+    padding: 6px 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #fff;
+}
+
+#contact .contact-content .left .btn-group .btn.success {
+    background-color: green;
+}
+
+#contact .contact-content .left .btn-group .btn.danger {
+    background-color: red;
+}
+
+.contact-content {
+    margin-bottom: 40px;
+}
+
+/* footer section */
+.foot {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    background-color: #eee;
+}
+
+.foot .footer-content {
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+
+.foot .footer-content h1 {
+    color: goldenrod;
+    font-family: "Tangerine", cursive;
+}
+
+.foot .footer-content p {
+    color:#555;
+}
+
+.foot .footer-content .links {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.foot .footer-content .links a{
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+    border: 2px solid black;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease-in;
+}
+
+.foot .footer-content .links a:hover {
+    background-color: black;
+    color: goldenrod;
+}
