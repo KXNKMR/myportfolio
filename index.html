@@ -1,364 +1,414 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./p1.css">
-    <!-- font -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- font 2 -->
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
-    <!-- icon -->
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-     <!-- media css -->
-      <link rel="stylesheet" href="./media.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kishan Kumar — Full-Stack Python Developer</title>
+<meta name="description" content="Kishan Kumar — Full-Stack Python Developer based in Bengaluru. Building with Flask, React, MySQL and JavaScript.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- navbar -->
-    <header>
-        <nav class="navbar">
-            <button class="menu-btn">
-                <i class="fa fa-bars"></i>
-            </button>
-            <ul class="items">
-                <li><a href="#home"><i class="fa-slab fa-regular fa-house"></i></a></li>
-                <li><a href="#about"><i class="fa-regular fa-user"></i></a></li>
-                <li><a href="#resume"><i class="fa-regular fa-file"></i></a></li>
-                <li><a href="#projects"><i class="fa-regular fa-image"></i></a></li>
-                <li><a href="#contact"><i class="fa-regular fa-envelope"></i></a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <!-- home -->
-    <section class="bckimg" id="home">
-        <div class="container home">
-            <h3 class="name">Kishan Kumar</h3>
-            <p class="bio">I'm Full-stack Mern Developer</p>
-            <ul class="hlinks">
-                <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
-                <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
-                <li><a href=""><i class="fa-brands fa-github"></i></a></li>
-                <li><a href=""><i class="fa-brands fa-linkedin"></i></a></li>
-            </ul>
-        </div>
-    </section>
+<!-- ================= NAV ================= -->
+<header class="nav-wrap">
+  <nav class="navbar">
+    <a href="#home" class="brand">KISHAN<span class="brand-dot">.</span>DEV</a>
 
-    <!-- about -->
-      <section id="about">
-        <div class="container">
-            <div class="title">
-                <h1>About</h1>
-                <p>I specialize in full-stack web development and frontend development, focusing on creating responsive designs and efficient backend solutions.</p>
-            </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
 
-           <div class="about-content">
-                <div class="left">
-                    <img src="./Gemini_Generated_Image_hppshzhppshzhpps.png" alt="no user image">
-                </div>
-                <div class="right">
-                     <div class="content">
-                        <div class="text">
-                            <h4>Fullstack Developer and Frontend Developer</h4>
-                            <p>I am a passionate Full Stack MERN Developer with a strong interest in building modern, responsive, and user-friendly web applications. I enjoy turning ideas into real projects using clean code and best practices. I am always learning new technologies to improve my skills and create better digital experiences.</p>
-                        </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-                        <div class="info">
-                            <ul class="list">
-                                <li class="list-item">
-                                    <strong>Birthday:</strong>
-                                    <span>31 March 2001</span>
-                                </li>
-                                <li class="list-item">
-                                    <strong>website:</strong>
-                                    <span>www.test.com</span>
-                                </li>
-                                <li class="list-item">
-                                    <strong>Mobile:</strong>
-                                    <span>6362006158</span>
-                                </li>
-                                <li class="list-item">
-                                    <strong>City:</strong>
-                                    <span>Bengaluru</span>
-                                </li>
-                            </ul>
-                            <ul class="list">
-                                <li class="list-item">
-                                    <strong>Age:</strong>
-                                    <span>24</span>
-                                </li>
-                                <li class="list-item">
-                                    <strong>Degree:</strong>
-                                    <span>BE Computer Science</span>
-                                </li>
-                                <li class="list-item">
-                                    <strong>Email:</strong>
-                                    <span>yourkishankumar@gmal.com</span>
-                                </li>
-                                <li class="list-item">
-                                    <strong>Course</strong>
-                                    <span>MERN  Fullstack</span>
-                                </li>
-                            </ul>
-                        </div>
+<main>
 
-                        <div class="desc">
-                            <p>I have hands-on experience in developing responsive websites, REST APIs, and dynamic web applications. I enjoy problem-solving, learning new tools, and working on projects that help me grow as a developer. My goal is to build impactful applications and continuously improve my technical skills.</p>
-                        </div>
-                    </div>
-                </div>
-           </div>
-        </div>
- </section>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-shine" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
 
- <!-- skills -->
-  <section>
-    <div class="container">
-        <div class="title">
-            <h1>Skills</h1>
-        </div>
+  <div class="container hero-inner">
+    <p class="hero-tag reveal">Full-Stack Python Developer &mdash; Bengaluru, IN</p>
+    <h1 class="hero-name reveal">
+      <span class="line">KISHAN</span>
+      <span class="line accent">KUMAR</span>
+    </h1>
+    <p class="hero-line reveal">
+      Built for full-stack performance. Flask and MySQL under the hood,
+      React and vanilla JS on the surface. Currently available for full-time roles.
+    </p>
+
+    <div class="hero-cta reveal">
+      <a href="#projects" class="btn btn-solid">View Work</a>
+      <a href="#contact" class="btn btn-ghost">Get In Touch</a>
     </div>
-    <div class="container skills">
-        <div class="sLeft">
-            <div class="slot">
-                <div class="container details">
-                    <h3>HTML</h3>
-                    <p>100%</p>
-                </div>
-                <div class="container bar">
-                    <progress value="100" min="0" max="100"></progress>
-                </div>
-            </div>
-            <div class="slot">
-                <div class="container details">
-                    <h3>CSS</h3>
-                    <p>85%</p>
-                </div>
-                <div class="container bar">
-                    <progress value="85" min="0" max="100"></progress>
-                </div>
-            </div>
-            <div class="slot">
-                <div class="container details">
-                    <h3>Javascript</h3>
-                    <p>70%</p>
-                </div>
-                <div class="container bar">
-                    <progress value="70" min="0" max="100"></progress>
-                </div>
-            </div>
-        </div>
-        <div class="sRight">
-            <div class="slot">
-                <div class="container details">
-                    <h3>React JS</h3>
-                    <p>70%</p>
-                </div>
-                <div class="container bar">
-                    <progress value="70" min="0" max="100"></progress>
-                </div>
-            </div>
-            <div class="slot">
-                <div class="container details">
-                    <h3>Node JS</h3>
-                    <p>70%</p>
-                </div>
-                <div class="container bar">
-                    <progress value="70" min="0" max="100"></progress>
-                </div>
-            </div>
-            <div class="slot">
-                <div class="container details">
-                    <h3>Express JS</h3>
-                    <p>70%</p>
-                </div>
-                <div class="container bar">
-                    <progress value="70" min="0" max="100"></progress>
-                </div>
-            </div>
-        </div>
+  </div>
+
+  <div class="spec-strip reveal">
+    <div class="spec-item">
+      <span class="spec-label">Stack</span>
+      <span class="spec-val">Flask / React / MySQL</span>
     </div>
-  </section>
-
-  <!-- resume section -->
-  <section id="resume">
-        <div class="container">
-            <div class="title">
-                <h1>Resume</h1>
-                <p>Below is an overview of my education and professional training. These experiences have helped me build a strong foundation in web development and software fundamentals.</p>
-            </div>
-       
-
-        <div class="resume-content">
-            <div class="left">
-                <h2>Courses</h2>
-
-                <div class="resume-item">
-                    <h3 class="resume-title">Fullstack Course</h3>
-                    <p>Completed an intensive Full Stack Web Development course covering HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB with real-world project experience.</p>
-                    <ul>
-                        <li>MERN-Stack</li>
-                        <li>5 months</li>
-                        <li>Be Practical Tech Solutions</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="right">
-                <h2>Education</h2>
-
-                <div class="resume-item">
-                    <h3 class="resume-title">Degree</h3>
-                    <p>2018-2024</p>
-                    <p>East West Institute of Technology, Bengaluru. <br>Computer Science Engineering</p>
-                    <p>Gained strong technical knowledge and practical experience through academic projects and coursework related to computer science and web technologies.</p>
-                </div>
-
-                <div class="resume-item">
-                    <h3 class="resume-title">PUC</h3>
-                    <p>2016-2018</p>
-                    <p>MES KK PU college, Bengaluru.</p>
-                    <p>Developed a solid foundation in mathematics, logical thinking, and computer basics, which sparked my interest in technology and programming.</p>
-                </div>
-
-                <div class="resume-item">
-                    <h3 class="resume-title">SSLC</h3>
-                    <p>2016</p>
-                    <p>Max Muller Public School, Bengaluru.</p>
-                    <p>Completed secondary education with a focus on core subjects and developed early problem-solving and analytical skills.</p>
-                </div>
-            </div>
-        </div>
-
+    <div class="spec-item">
+      <span class="spec-label">Base</span>
+      <span class="spec-val">Bengaluru, IN</span>
     </div>
-  </section>
-
-   <!-- projects -->
-   <section id="projects">
-        <div class="container">
-            <div class="title">
-                <h1>Projects</h1>
-                <p>Here are some of the projects I have worked on to apply my technical skills and gain real-world development experience.</p>
-            </div>
-
-            <div class="projects-content">
-                <div class="card">
-                    <div class="card-img">
-                        <img src="https://picsum.photos/id/66/500/500" alt="project-1">
-                    </div>
-                    <div class="card-content">
-                        <h4>Project-1</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore dolor cumque.</p>
-                        <div class="links">
-                            <a href="#" class="live">Live</a>
-                            <a href="#" class="git">Github</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <div class="card-img">
-                        <img src="https://picsum.photos/id/29/500/500" alt="project-2">
-                    </div>
-                    <div class="card-content">
-                        <h4>Project-2</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore dolor cumque.</p>
-                        <div class="links">
-                            <a href="#" class="live">Live</a>
-                            <a href="#" class="git">Github</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="card-img">
-                        <img src="https://picsum.photos/id/147/500/500" alt="project-3">
-                    </div>
-                    <div class="card-content">
-                        <h4>Project-3</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore dolor cumque.</p>
-                        <div class="links">
-                            <a href="#" class="live">Live</a>
-                            <a href="#" class="git">Github</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="card">
-                    <div class="card-img">
-                        <img src="https://picsum.photos/id/77/500/500" alt="project-4">
-                    </div>
-                    <div class="card-content">
-                        <h4>Project-4</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore dolor cumque.</p>
-                        <div class="links">
-                            <a href="#" class="live">Live</a>
-                            <a href="#" class="git">Github</a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-   </section>
-
-   <!-- contact section -->
-<section id="contact">
-        <div class="container">
-            <div class="title">
-                <h1>Contact Me</h1>
-                <p>Feel free to reach out to me for job opportunities, collaborations, or project discussions. I am always open to learning, networking, and new challenges.</p>
-            </div>
-
-            <div class="contact-content">
-                <div class="left">
-                    <form autocomplete="off" method="post">
-                        <div class="form-item">
-                            <input type="text" name="name" id="name" class="form-input" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-item">
-                            <input type="email" name="email" id="email" class="form-input" placeholder="Mail" required>
-                        </div>
-                        <div class="form-item">
-                            <input type="number" name="mobile" id="mobile" class="form-input" placeholder="Phone" required>
-                        </div>
-                        <div class="form-item">
-                            <textarea name="msg" id="msg" class="form-input" required cols="40" rows="6" placeholder="Your Message"></textarea>
-                        </div>
-                        <div class="btn-group">
-                            <button type="submit" class="btn success">Send</button>
-                            <button type="reset" class="btn danger">Clear</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <div class="spec-item">
+      <span class="spec-label">Experience</span>
+      <span class="spec-val">2+ Years</span>
+    </div>
+    <div class="spec-item">
+      <span class="spec-label">Status</span>
+      <span class="spec-val status-val"><span class="status-dot"></span>Available</span>
+    </div>
+  </div>
 </section>
 
-<!-- footer -->
- <footer class="foot">
-        <div class="footer-content">
-            <h1>KK</h1>
-            <p>Thank you for visiting my portfolio. Let’s connect and create something meaningful together.</p>
+<div class="divider divider-a" aria-hidden="true"></div>
 
-            <div class="links">
-                <a href="#"> <i class="fa-brands fa-x-twitter"></i> </a>
-                <a href="#"> <i class="fa-brands fa-facebook"></i> </a>
-                <a href="#"> <i class="fa-brands fa-instagram"></i> </a>
-                <a href="#"> <i class="fa-brands fa-linkedin"></i> </a>
-                <a href="#"> <i class="fa-brands fa-github"></i> </a>
-            </div>
+<!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="section-eyebrow reveal">About</p>
+    <h2 class="section-title reveal">Backend-minded, frontend-fluent.</h2>
 
-            <div class="content">
-                <p>All rights reserved &copy; <span id="yr"></span> </p>
-            </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          I'm a full-stack developer who taught myself to think in both directions &mdash; how data moves
+          through a Flask API and MySQL schema, and how it should look and feel once it hits the browser.
+          I completed my Python full-stack training in 2026 after finishing my engineering degree, and I've
+          spent the months since shipping real projects: an e-commerce platform, a movie-booking system,
+          an analytics dashboard, and freelance client sites.
+        </p>
+        <p>
+          Before this, I spent close to two years in front-end and client-facing development at
+          <strong>VG Digital House</strong>, which is where I got comfortable turning a client's vague brief
+          into a working interface. Now I'm looking for a full-stack role where I can own a feature from
+          the database up to the UI.
+        </p>
+
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num"><span class="counter" data-target="6">0</span>+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span class="counter" data-target="2">0</span></span>
+            <span class="stat-label">Freelance Clients</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num"><span class="counter" data-target="2">0</span>+</span>
+            <span class="stat-label">Yrs Front-End Exp.</span>
+          </div>
         </div>
- </footer>
+      </div>
 
-    <script src="./p1.js"></script>
-    <script>
-        let yr = document.getElementById("yr")
-        yr.innerText = new Date().getFullYear();
-    </script>
+      <div class="about-card reveal">
+        <div class="plate-label">Build Sheet</div>
+        <ul class="spec-list">
+          <li><span>Name</span><strong>Kishan Kumar</strong></li>
+          <li><span>Role</span><strong>Full-Stack Python Developer</strong></li>
+          <li><span>Based In</span><strong>Bengaluru, India</strong></li>
+          <li><span>Born</span><strong>31 Mar 2001</strong></li>
+          <li><span>Education</span><strong>B.E. Computer Science</strong></li>
+          <li><span>Email</span><strong>yourkishankumar@gmail.com</strong></li>
+          <li><span>Phone</span><strong>+91 63620 06158</strong></li>
+          <li><span>Status</span><strong class="status-open">Open to Work</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section section-alt diagonal-a">
+  <div class="container">
+    <p class="section-eyebrow reveal">Skills</p>
+    <h2 class="section-title reveal">The stack, layer by layer.</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-index">01</div>
+        <h3 class="skill-head">Frontend</h3>
+        <ul class="skill-list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>React</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-index">02</div>
+        <h3 class="skill-head">Backend</h3>
+        <ul class="skill-list">
+          <li>Python</li>
+          <li>Flask</li>
+          <li>REST APIs</li>
+        </ul>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-index">03</div>
+        <h3 class="skill-head">Database</h3>
+        <ul class="skill-list">
+          <li>MySQL</li>
+          <li>Schema Design</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="section-eyebrow reveal">Experience &amp; Education</p>
+    <h2 class="section-title reveal">Where the work happened.</h2>
+
+    <div class="timeline-grid">
+
+      <div class="timeline-col reveal">
+        <h3 class="timeline-head">Work</h3>
+
+        <div class="tl-item">
+          <span class="tl-marker"></span>
+          <div class="tl-content">
+            <h4>Front-End &amp; Client-Facing Developer</h4>
+            <p class="tl-org">VG Digital House</p>
+            <p class="tl-desc">Close to two years building and maintaining client-facing front-end work, translating client requirements directly into shipped interfaces.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-marker"></span>
+          <div class="tl-content">
+            <h4>Freelance Website Redesign</h4>
+            <p class="tl-org">Valtrix Solutions</p>
+            <p class="tl-desc">End-to-end redesign built on Flask with vanilla HTML/CSS/JS &mdash; from layout to deployment-ready front end.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-marker"></span>
+          <div class="tl-content">
+            <h4>Freelance Website Redesign</h4>
+            <p class="tl-org">RS Constructions</p>
+            <p class="tl-desc">Full redesign for a Bengaluru-based construction company, same Flask + vanilla JS stack, tuned for a more corporate, trust-first look.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-col reveal">
+        <h3 class="timeline-head">Education</h3>
+
+        <div class="tl-item">
+          <span class="tl-marker"></span>
+          <div class="tl-content">
+            <h4>Python Full-Stack Development</h4>
+            <p class="tl-org">Be Practical Tech Solutions &middot; 2026</p>
+            <p class="tl-desc">Intensive program covering Python, Flask, MySQL, REST API design, and modern front-end development.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-marker"></span>
+          <div class="tl-content">
+            <h4>B.E. Computer Science Engineering</h4>
+            <p class="tl-org">East West Institute of Technology, Bengaluru &middot; 2018&ndash;2024</p>
+            <p class="tl-desc">Core CS fundamentals, data structures, and academic project work in web technologies.</p>
+          </div>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-marker"></span>
+          <div class="tl-content">
+            <h4>PUC</h4>
+            <p class="tl-org">MES KK PU College, Bengaluru &middot; 2016&ndash;2018</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="divider divider-b" aria-hidden="true"></div>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section section-alt diagonal-b">
+  <div class="container">
+    <p class="section-eyebrow reveal">Selected Work</p>
+    <h2 class="section-title reveal">The lineup.</h2>
+    <p class="section-lead reveal">Personal builds and freelance client work &mdash; all full-stack, all deployed with a real database behind them.</p>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal">
+        <div class="project-thumb"><span class="thumb-route">/namma-bazaar</span></div>
+        <div class="project-body">
+          <h3>Namma Bazaar</h3>
+          <p>A full-stack e-commerce platform &mdash; product catalog, cart, checkout flow and an admin panel, backed by a Flask REST API and MySQL.</p>
+          <div class="tag-row">
+            <span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live &rarr;</a>
+            <a href="#" class="proj-link">GitHub &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb"><span class="thumb-route">/cinebook</span></div>
+        <div class="project-body">
+          <h3>CineBook</h3>
+          <p>A cinema ticket-booking system with live seat selection, showtime management and booking history, built on Flask and MySQL.</p>
+          <div class="tag-row">
+            <span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">HTML/CSS/JS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live &rarr;</a>
+            <a href="#" class="proj-link">GitHub &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb"><span class="thumb-route">/social-analytics</span></div>
+        <div class="project-body">
+          <h3>Social Media Analytics Dashboard</h3>
+          <p>An interactive dashboard visualizing social engagement metrics with Chart.js, powered by a Flask backend serving processed data.</p>
+          <div class="tag-row">
+            <span class="tag">Flask</span><span class="tag">Chart.js</span><span class="tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live &rarr;</a>
+            <a href="#" class="proj-link">GitHub &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb"><span class="thumb-route">/csv-to-mysql</span></div>
+        <div class="project-body">
+          <h3>CSV &rarr; MySQL REST API</h3>
+          <p>A generic REST API that ingests CSV uploads, parses and loads them into MySQL, and exposes clean endpoints &mdash; tested end-to-end in Postman.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">REST API</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live &rarr;</a>
+            <a href="#" class="proj-link">GitHub &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb"><span class="thumb-route">/valtrix-solutions</span></div>
+        <div class="project-body">
+          <h3>Valtrix Solutions <span class="freelance-tag">Freelance</span></h3>
+          <p>Complete client website redesign &mdash; new layout, structure and front end, built on Flask with vanilla HTML/CSS/JS.</p>
+          <div class="tag-row">
+            <span class="tag">Flask</span><span class="tag">HTML/CSS/JS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb"><span class="thumb-route">/rs-constructions</span></div>
+        <div class="project-body">
+          <h3>RS Constructions <span class="freelance-tag">Freelance</span></h3>
+          <p>Website redesign for a Bengaluru construction firm &mdash; a cleaner, trust-first front end on the same Flask + vanilla JS stack.</p>
+          <div class="tag-row">
+            <span class="tag">Flask</span><span class="tag">HTML/CSS/JS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">Live &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section">
+  <div class="container contact-grid">
+
+    <div class="contact-copy reveal">
+      <p class="section-eyebrow">Contact</p>
+      <h2 class="section-title">Let's build something.</h2>
+      <p class="section-lead">
+        Open to full-stack developer roles and freelance projects. The fastest way to reach me is email &mdash;
+        I'll usually reply within a day.
+      </p>
+
+      <ul class="contact-list">
+        <li><span class="contact-label">Email</span><a href="mailto:yourkishankumar@gmail.com">yourkishankumar@gmail.com</a></li>
+        <li><span class="contact-label">Phone</span><a href="tel:+916362006158">+91 63620 06158</a></li>
+        <li><span class="contact-label">Location</span><span>Bengaluru, Karnataka, India</span></li>
+      </ul>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <div class="form-row">
+        <span class="req-label">Inquiry Form</span>
+      </div>
+      <label class="field">
+        <span>Name</span>
+        <input type="text" name="name" id="cf-name" required placeholder="Your name">
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input type="email" name="email" id="cf-email" required placeholder="you@example.com">
+      </label>
+      <label class="field">
+        <span>Message</span>
+        <textarea name="message" id="cf-message" rows="5" required placeholder="What are you building?"></textarea>
+      </label>
+      <button type="submit" class="btn btn-solid btn-block">Send Message &rarr;</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <a href="#home" class="brand">KISHAN<span class="brand-dot">.</span>DEV</a>
+    <ul class="footer-socials">
+      <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:yourkishankumar@gmail.com">Email</a></li>
+    </ul>
+    <p class="footer-note">&copy; <span id="yr"></span> Kishan Kumar. Built from scratch, no template.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
